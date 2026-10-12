@@ -1,38 +1,34 @@
-# Portfólio | Flávio da Costa Marques
+# Portfólio Profissional — Flávio da Costa Marques
 
-Este repositório reúne meu portfólio profissional como Desenvolvedor Full Stack.
+Portfólio web para apresentar minha trajetória em desenvolvimento de software, projetos, tecnologias e certificações.
 
-## Sobre
+🔗 **Acesse o portfólio:** https://flavio-dev.vercel.app/
 
-O projeto apresenta minha trajetória, principais habilidades, certificações e projetos em destaque, com interface moderna, bilíngue (PT/EN) e foco em experiência visual.
+## Perfil
 
-## Destaques
-
-- Apresentação profissional com identidade visual própria
-- Sessões de trajetória, skills, certificações e recomendações
-- Galeria de projetos com imagens e previews em vídeo
-- Formulário de contato integrado
+Desenvolvedor de Software Júnior com experiência em TI corporativa e projetos web. Foco em desenvolvimento backend com Python/Django, APIs REST, bancos de dados e integrações, com experiência complementar em React, Next.js e TypeScript.
 
 ## Projetos em destaque
 
-- Sim Aceito
-- MeteoHUB
-- TecnoBoard
-- Jornada Viagens
-- Gestão de Ativos Dress
-- Controle de Notas
-- Gerenciador de Tarefas
-- Ignite Feed
+- **Elo Terapêutico** — plataforma de gestão clínica em desenvolvimento/pré-produção.
+- **Sim, Aceito** — sistema de gestão de casamentos com orçamentos, contratos, itens e agendamentos.
+- **MeteoHUB** — dashboard meteorológico com React, TypeScript e APIs externas.
+- **TecnoBoard e Jornada Viagens** — projetos web complementares.
 
 ## Tecnologias
 
-- Next.js
-- React
-- TypeScript
-- Framer Motion
+- **Backend:** Python, Django, Django REST Framework, Node.js, Express
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Bootstrap
+- **Dados e integrações:** PostgreSQL, SQL Server, Prisma, APIs REST, Celery, Redis
+- **Ferramentas:** Git, GitHub, Docker
+
+## Formação
+
+- Análise e Desenvolvimento de Sistemas — UNIASSELVI (previsão: julho de 2028)
+- Técnico em Desenvolvimento de Sistemas — SENAI FIRJAN São Gonçalo (concluído em dezembro de 2025)
 
 ## Contato
 
-- LinkedIn: https://www.linkedin.com/in/flavio-costa-8aaa71377/
-- GitHub: https://github.com/FlavioProgramador
-- E-mail: flavionegocios2004@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/flavio-developer/)
+- [GitHub](https://github.com/FlavioProgramador/)
+- [E-mail](mailto:flavionegocios2004@gmail.com)
