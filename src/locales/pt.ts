@@ -107,6 +107,10 @@ export const pt = {
     status: 'Status: 200 OK',
     items: [
       {
+        title: 'Elo Terapêutico',
+        description: 'Plataforma SaaS de gestão clínica para terapeutas: agenda, pacientes, prontuário eletrônico, telemedicina, financeiro e documentos em um só lugar.'
+      },
+      {
         title: 'Sim Aceito',
         description: 'Plataforma completa para gestão de casamentos. Controle orçamentos, contratos, convidados e calendário em um só lugar.'
       },

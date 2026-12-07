@@ -24,6 +24,28 @@ const projectCardVariants = {
 
 const projectsData = [
   {
+    title: 'Elo Terapêutico',
+    description: 'Plataforma SaaS de gestão clínica para terapeutas: agenda, pacientes, prontuário eletrônico, telemedicina, financeiro e documentos.',
+    tech: ['Django', 'Next.js', 'TypeScript', 'Celery', 'LiveKit'],
+    github: 'https://github.com/FlavioProgramador/EloTerapeutico',
+    demo: '#',
+    images: [
+      '/projects/eloterapeutico/herolanding.png',
+      '/projects/eloterapeutico/visaogeral.png',
+      '/projects/eloterapeutico/agenda-calendario.png',
+      '/projects/eloterapeutico/pacientes.png',
+      '/projects/eloterapeutico/pacientes-prontuario.png',
+      '/projects/eloterapeutico/documentos.png',
+      '/projects/eloterapeutico/formularios.png',
+      '/projects/eloterapeutico/financeiro.png',
+      '/projects/eloterapeutico/relatorios.png',
+      '/projects/eloterapeutico/comunicacoes.png',
+      '/projects/eloterapeutico/configuracoes.png',
+      '/projects/eloterapeutico/lia-ia.png',
+      '/projects/eloterapeutico/suporte.png'
+    ]
+  },
+  {
     title: 'Sim Aceito',
     description: 'Plataforma completa para gestão de casamentos. Controle orçamentos, contratos, convidados e calendário em um só lugar.',
     tech: ['Django', 'PostgreSQL', 'HTMX', 'CSS', 'JS'],

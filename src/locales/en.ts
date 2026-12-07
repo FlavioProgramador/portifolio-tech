@@ -107,6 +107,10 @@ export const en = {
     status: 'Status: 200 OK',
     items: [
       {
+        title: 'Elo Terapêutico',
+        description: 'Clinical management SaaS for therapists: scheduling, patients, electronic records, telehealth, finances, and documents in one place.'
+      },
+      {
         title: 'Sim Aceito',
         description: 'Complete wedding management platform. Keep budgets, contracts, guests, and schedules in one place.'
       },
