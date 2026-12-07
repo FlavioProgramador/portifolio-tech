@@ -11,15 +11,15 @@ export const pt = {
     greeting: 'Olá, mundo! Eu sou',
     role: 'Full Stack Developer',
     rolePrefix: 'Desenvolvedor',
-    description: 'Apaixonado por criar experiências digitais elegantes e funcionais. Transformo ideias em código limpo e eficiente.',
+    description: 'Desenvolvedor de Software com foco em engenharia de software e resolução de problemas. Construo sistemas web, integrações e automações que resolvem necessidades reais.',
     ctaProjects: 'Ver Projetos',
     ctaContact: 'Falar Comigo'
   },
   about: {
     title: 'Sobre mim',
-    p1: 'Atuo como desenvolvedor Full Stack com um apetite insaciável por tecnologia. Meu foco é projetar e construir aplicações robustas que unam um design atraente a back-ends extremamente eficientes.',
-    p2: 'Minha base técnica foi sólida desde o princípio: me formei como Técnico em Desenvolvimento de Sistemas pelo SENAI (2025). Para expandir ainda mais minha visão arquitetural, iniciei a graduação em Análise e Desenvolvimento de Sistemas na Uniasselvi.',
-    p3: 'Hoje, entrego valor real no mercado trabalhando como Jovem Aprendiz de TI. O contato diário com o desenvolvimento web e a resolução de problemas práticos aceleram minha evolução e me desafiam a entregar o melhor código todos os dias.',
+    p1: 'Sou desenvolvedor com experiência em sistemas corporativos, aplicações web, integrações e automação de processos. Trabalho com requisitos, regras de negócio, desenvolvimento Full Stack, bancos de dados, serviços Microsoft e IA aplicada.',
+    p2: 'Sou Técnico em Desenvolvimento de Sistemas pelo SENAI FIRJAN São Gonçalo (2025) e curso Análise e Desenvolvimento de Sistemas na UNIASSELVI, com conclusão prevista para julho de 2028.',
+    p3: 'Como Jovem Aprendiz de TI na Dress To, desenvolvi sistemas de gestão de ativos, de assinatura de termos de equipamentos integrado ao SharePoint e Entra ID, e de controle de vencimentos de notas fiscais. Gosto de investigar problemas e construir soluções práticas para necessidades operacionais.',
     projects: 'PROJETOS',
     years: 'ANOS ESTUDANDO',
     techs: 'TECNOLOGIAS',
@@ -27,8 +27,8 @@ export const pt = {
     githubActivity: 'Atividade de Código',
     location: 'Brasil',
     education: 'Análise e Desenvolvimento de Sistemas',
-    job: 'Jovem Aprendiz em TI',
-    language: 'Inglês Técnico',
+    job: 'Desenvolvedor de Software Júnior',
+    language: 'Inglês: leitura B2',
     downloadCV: 'Baixar CV (PDF)'
   },
   workflow: {
@@ -61,14 +61,14 @@ export const pt = {
       {
         title: 'Análise e Desenv. de Sistemas',
         org: 'Uniasselvi',
-        date: '2026 - Cursando',
+        date: '2026 - Jul/2028 (previsão)',
         desc: 'Ensino superior focado em engenharia de software e arquitetura de sistemas.',
         tags: ['education', 'college']
       },
       {
         title: 'Técnico em Desenv. de Sistemas',
-        org: 'SENAI',
-        date: '2024 - 2025',
+        org: 'SENAI FIRJAN São Gonçalo',
+        date: '2024 - Dez/2025',
         desc: 'Formação técnica base abordando lógica, banco de dados e programação web.',
         tags: ['education', 'technical']
       },
@@ -80,10 +80,10 @@ export const pt = {
         tags: ['education', 'language']
       },
       {
-        title: 'Jovem Aprendiz em TI',
-        org: 'Empresa Atual',
-        date: '2025 - Em andamento',
-        desc: 'Atuação prática com manutenção e desenvolvimento de soluções tecnológicas internas.',
+        title: 'Jovem Aprendiz de TI',
+        org: 'Dress To',
+        date: 'Mar/2025 - Set/2026',
+        desc: 'Desenvolvi sistemas de gestão de ativos de TI, de assinatura de termos de equipamentos (integrado ao SharePoint e Entra ID) e de controle de vencimentos de notas fiscais, além de consultas SQL Server para validação de dados e investigação de falhas.',
         tags: ['work', 'apprentice']
       }
     ]
@@ -91,11 +91,13 @@ export const pt = {
   certificates: {
     title: 'Certificações',
     items: [
-      { title: 'Técnico em Desenvolvimento de Sistemas', issuer: 'SENAI', date: '2025' },
-      { title: 'Análise e Desenvolvimento de Sistemas', issuer: 'Uniasselvi', date: 'Em andamento' },
-      { title: 'Análise e Projeto de Sistemas Computacionais', issuer: 'UNIASSELVI', date: 'Concluído' },
-      { title: 'Engenharia de Software', issuer: 'FIAP', date: 'Concluído' },
-      { title: 'Gestão Ágil de Projetos', issuer: 'SENAI', date: 'Concluído' },
+      { title: 'Python Data Associate', issuer: 'DataCamp', date: '06/2026' },
+      { title: 'AI Engineer for Developers Associate', issuer: 'DataCamp', date: '06/2026' },
+      { title: 'Inteligência Artificial e Computacional (80 h)', issuer: 'FIAP', date: '05/2026' },
+      { title: 'Engenharia de Software', issuer: 'FIAP', date: '02/2026' },
+      { title: 'Análise e Projeto de Sistemas Computacionais', issuer: 'UNIASSELVI', date: '02/2026' },
+      { title: 'Gestão Ágil de Projetos', issuer: 'SENAI', date: '02/2025' },
+      { title: 'Técnico em Desenvolvimento de Sistemas', issuer: 'SENAI FIRJAN', date: '12/2025' },
       { title: 'Fundamentos de UX Research', issuer: 'SENAI', date: 'Concluído' },
       { title: 'Lei Geral de Proteção de Dados', issuer: 'SENAI', date: 'Concluído' }
     ]
@@ -108,15 +110,15 @@ export const pt = {
     items: [
       {
         title: 'Elo Terapêutico',
-        description: 'Plataforma SaaS de gestão clínica para terapeutas: agenda, pacientes, prontuário eletrônico, telemedicina, financeiro e documentos em um só lugar.'
+        description: 'SaaS multi-tenant de gestão clínica para terapeutas: agenda, prontuário, financeiro e documentos, com telemedicina via LiveKit (criptografia ponta a ponta), a assistente de IA Lia e pagamentos pelo Mercado Pago.'
       },
       {
         title: 'Sim Aceito',
-        description: 'Plataforma completa para gestão de casamentos. Controle orçamentos, contratos, convidados e calendário em um só lugar.'
+        description: 'Sistema de gestão de casamentos com orçamentos, itens, contratos e agendamentos, cálculos financeiros com precisão decimal e PDFs com QR Code e hash SHA-256.'
       },
       {
         title: 'MeteoHUB',
-        description: 'Site de busca de condições climáticas em tempo real com interface moderna e responsiva.'
+        description: 'Plataforma meteorológica que integra APIs externas, com favoritos, histórico, validação de dados e autenticação JWT.'
       },
       {
         title: 'TecnoBoard',
@@ -128,11 +130,11 @@ export const pt = {
       },
       {
         title: 'Gestão de Ativos Dress',
-        description: 'Sistema completo para gerenciamento e controle de ativos, facilitando a visualização e manutenção.'
+        description: 'Sistema de gestão de ativos de TI com entrada e saída de equipamentos, histórico de cada item, vínculos entre máquinas, monitores e usuários, e controle de assinaturas e certificados digitais.'
       },
       {
         title: 'Controle de Notas',
-        description: 'Sistema web para gerenciamento e controle de vencimentos de notas fiscais com interface amigável e relatórios detalhados.'
+        description: 'Aplicação de controle de vencimentos de notas fiscais, com cálculo de dias úteis e feriados.'
       },
       {
         title: 'Gerenciador de Tarefas',

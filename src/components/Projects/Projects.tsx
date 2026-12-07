@@ -26,7 +26,7 @@ const projectsData = [
   {
     title: 'Elo Terapêutico',
     description: 'Plataforma SaaS de gestão clínica para terapeutas: agenda, pacientes, prontuário eletrônico, telemedicina, financeiro e documentos.',
-    tech: ['Django', 'Next.js', 'TypeScript', 'Celery', 'LiveKit'],
+    tech: ['Django REST', 'Next.js', 'TypeScript', 'PostgreSQL', 'Celery', 'Redis', 'LiveKit', 'Mercado Pago'],
     github: 'https://github.com/FlavioProgramador/EloTerapeutico',
     demo: '#',
     images: [
@@ -48,7 +48,7 @@ const projectsData = [
   {
     title: 'Sim Aceito',
     description: 'Plataforma completa para gestão de casamentos. Controle orçamentos, contratos, convidados e calendário em um só lugar.',
-    tech: ['Django', 'PostgreSQL', 'HTMX', 'CSS', 'JS'],
+    tech: ['Python', 'Django', 'Django REST', 'PostgreSQL', 'HTMX', 'Bootstrap'],
     github: 'https://github.com/FlavioProgramador/Sim-Aceito-Wedding-Management',
     demo: '#',
     images: [
@@ -63,7 +63,7 @@ const projectsData = [
   {
     title: 'MeteoHUB',
     description: 'Site de busca de condições climáticas em tempo real com interface moderna e responsiva.',
-    tech: ['React 18', 'TypeScript', 'Vite', 'Axios', 'Recharts'],
+    tech: ['React', 'TypeScript', 'Node.js', 'Express', 'Prisma', 'PostgreSQL'],
     github: 'https://github.com/FlavioProgramador/MeteoHUB',
     demo: '#',
     video: '/projects/meteohub/meteohubvvideo.mp4'

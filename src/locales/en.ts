@@ -11,15 +11,15 @@ export const en = {
     greeting: 'Hello, world! I am',
     role: 'Full Stack Developer',
     rolePrefix: 'Developer',
-    description: 'Passionate about creating elegant and functional digital experiences. I turn ideas into clean and efficient code.',
+    description: 'Software Developer focused on software engineering and problem solving. I build web systems, integrations, and automations that solve real needs.',
     ctaProjects: 'View Projects',
     ctaContact: 'Contact Me'
   },
   about: {
     title: 'About me',
-    p1: 'I work as a Full Stack developer with an insatiable appetite for technology. My focus is designing and building robust applications that merge attractive design with highly efficient back-ends.',
-    p2: 'My technical foundation was solid from the start: I graduated as a Systems Development Technician from SENAI (2025). To further expand my architectural vision, I started a degree in Systems Analysis and Development at Uniasselvi.',
-    p3: 'Today, I deliver real value in the market working as an IT Apprentice. Daily contact with web development and solving practical problems accelerate my evolution and challenge me to deliver the best code every day.',
+    p1: 'I am a developer with experience in corporate systems, web applications, integrations, and process automation. I work with requirements, business rules, Full Stack development, databases, Microsoft services, and applied AI.',
+    p2: 'I am a Systems Development Technician from SENAI FIRJAN São Gonçalo (2025) and I am studying Systems Analysis and Development at UNIASSELVI, expected to graduate in July 2028.',
+    p3: 'As an IT Apprentice at Dress To, I built an IT asset management system, an equipment term signing system integrated with SharePoint and Entra ID, and an invoice due-date tracker. I enjoy investigating problems and building practical solutions for operational needs.',
     projects: 'PROJECTS',
     years: 'YEARS STUDYING',
     techs: 'TECHNOLOGIES',
@@ -27,8 +27,8 @@ export const en = {
     githubActivity: 'Coding Activity',
     location: 'Brazil',
     education: 'Systems Analysis and Development',
-    job: 'IT Apprentice',
-    language: 'Technical English',
+    job: 'Junior Software Developer',
+    language: 'English: B2 reading',
     downloadCV: 'Download CV (PDF)'
   },
   workflow: {
@@ -61,14 +61,14 @@ export const en = {
       {
         title: 'Systems Analysis & Dev',
         org: 'Uniasselvi',
-        date: '2026 - Present',
+        date: '2026 - Jul/2028 (expected)',
         desc: 'Higher education focused on software engineering and systems architecture.',
         tags: ['education', 'college']
       },
       {
         title: 'Systems Dev Technician',
-        org: 'SENAI',
-        date: '2024 - 2025',
+        org: 'SENAI FIRJAN São Gonçalo',
+        date: '2024 - Dec/2025',
         desc: 'Core technical training covering logic, databases, and web programming.',
         tags: ['education', 'technical']
       },
@@ -81,9 +81,9 @@ export const en = {
       },
       {
         title: 'IT Apprentice',
-        org: 'Current Company',
-        date: '2025 - Present',
-        desc: 'Practical work maintaining and developing internal technological solutions.',
+        org: 'Dress To',
+        date: 'Mar/2025 - Sep/2026',
+        desc: 'Built an IT asset management system, an equipment term signing system (integrated with SharePoint and Entra ID), and an invoice due-date tracker, plus SQL Server queries for data validation and troubleshooting.',
         tags: ['work', 'apprentice']
       }
     ]
@@ -91,11 +91,13 @@ export const en = {
   certificates: {
     title: 'Certifications',
     items: [
-      { title: 'Systems Development Technician', issuer: 'SENAI', date: '2025' },
-      { title: 'Systems Analysis and Development', issuer: 'Uniasselvi', date: 'In progress' },
-      { title: 'Analysis and Design of Computer Systems', issuer: 'UNIASSELVI', date: 'Completed' },
-      { title: 'Software Engineering', issuer: 'FIAP', date: 'Completed' },
-      { title: 'Agile Project Management', issuer: 'SENAI', date: 'Completed' },
+      { title: 'Python Data Associate', issuer: 'DataCamp', date: '06/2026' },
+      { title: 'AI Engineer for Developers Associate', issuer: 'DataCamp', date: '06/2026' },
+      { title: 'Artificial and Computational Intelligence (80 h)', issuer: 'FIAP', date: '05/2026' },
+      { title: 'Software Engineering', issuer: 'FIAP', date: '02/2026' },
+      { title: 'Analysis and Design of Computer Systems', issuer: 'UNIASSELVI', date: '02/2026' },
+      { title: 'Agile Project Management', issuer: 'SENAI', date: '02/2025' },
+      { title: 'Systems Development Technician', issuer: 'SENAI FIRJAN', date: '12/2025' },
       { title: 'UX Research Fundamentals', issuer: 'SENAI', date: 'Completed' },
       { title: 'General Data Protection Law', issuer: 'SENAI', date: 'Completed' }
     ]
@@ -108,15 +110,15 @@ export const en = {
     items: [
       {
         title: 'Elo Terapêutico',
-        description: 'Clinical management SaaS for therapists: scheduling, patients, electronic records, telehealth, finances, and documents in one place.'
+        description: 'Multi-tenant clinical management SaaS for therapists: scheduling, records, finances, and documents, with end-to-end encrypted telehealth via LiveKit, the Lia AI assistant, and Mercado Pago payments.'
       },
       {
         title: 'Sim Aceito',
-        description: 'Complete wedding management platform. Keep budgets, contracts, guests, and schedules in one place.'
+        description: 'Wedding management system with budgets, items, contracts, and scheduling, decimal-precision financial calculations, and PDFs with QR codes and SHA-256 hashes.'
       },
       {
         title: 'MeteoHUB',
-        description: 'Real-time weather search site with a modern and responsive interface.'
+        description: 'Weather platform integrating external APIs, with favorites, history, data validation, and JWT authentication.'
       },
       {
         title: 'TecnoBoard',
@@ -128,11 +130,11 @@ export const en = {
       },
       {
         title: 'Dress Asset Management',
-        description: 'Complete system for asset management and control, making visualization and maintenance easier.'
+        description: 'IT asset management system with equipment check-in and check-out, item history, links between machines, monitors, and users, and tracking of subscriptions and digital certificates.'
       },
       {
         title: 'Invoice Management',
-        description: 'Web system for managing invoice due dates with a user-friendly interface and detailed reports.'
+        description: 'Invoice due-date tracking application with business-day and holiday calculations.'
       },
       {
         title: 'Task Manager',

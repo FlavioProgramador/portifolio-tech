@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import styles from './Skills.module.css';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { FaReact, FaNodeJs, FaPython, FaDocker, FaGitAlt, FaHtml5, FaCss3Alt, FaBootstrap } from 'react-icons/fa';
-import { SiTypescript, SiNextdotjs, SiPostgresql, SiTailwindcss, SiFigma, SiJavascript, SiDjango, SiExpress, SiMysql } from 'react-icons/si';
+import { SiTypescript, SiNextdotjs, SiPostgresql, SiTailwindcss, SiFigma, SiJavascript, SiDjango, SiExpress, SiMysql, SiRedis, SiCelery, SiPrisma, SiGithubactions } from 'react-icons/si';
 import { DiMsqlServer, DiSqllite } from 'react-icons/di';
 
 const frontendSkills = [
@@ -23,6 +23,10 @@ const backendSkills = [
   { name: 'Express', icon: <SiExpress /> },
   { name: 'Python', icon: <FaPython /> },
   { name: 'Django', icon: <SiDjango /> },
+  { name: 'Django REST', icon: <SiDjango /> },
+  { name: 'Prisma', icon: <SiPrisma /> },
+  { name: 'Celery', icon: <SiCelery /> },
+  { name: 'Redis', icon: <SiRedis /> },
   { name: 'PostgreSQL', icon: <SiPostgresql /> },
   { name: 'MySQL', icon: <SiMysql /> },
   { name: 'SQL Server', icon: <DiMsqlServer /> },
@@ -32,6 +36,7 @@ const backendSkills = [
 const toolsSkills = [
   { name: 'Docker', icon: <FaDocker /> },
   { name: 'GitHub', icon: <FaGitAlt /> },
+  { name: 'GitHub Actions', icon: <SiGithubactions /> },
   { name: 'Figma', icon: <SiFigma /> },
 ];
 
